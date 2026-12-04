@@ -1,0 +1,135 @@
+config_version = 20
+
+[bar.default]
+capsule = false
+end = [ "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "control-center", "session" ]
+radius = 0
+start = [ "launcher", "workspaces", "ram", "cpu" ]
+
+[lockscreen_widgets]
+schema_version = 2
+widget_order = [ "lockscreen-login-box@HDMI-A-2", "lockscreen-login-box@winit" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@winit"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 468.0000305175781
+    cy = 826.0692749023438
+    output = "winit"
+    placement_height = 1014.0
+    placement_width = 936.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@winit".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugins]
+enabled = [
+    "muhammadessam/network-control",
+    "raycursive/niri-displays",
+    "kenn/keybind-cheatsheet",
+    "nirikshak01/flexa",
+    "ashmitw/wallpaper-station"
+]
+
+[shell]
+font_family = "Cantarell"
+telemetry_enabled = true
+
+    [shell.launcher]
+    search_position = "top"
+    width = 560
+
+    [shell.panel]
+    border_width = 0.0
+
+[theme]
+custom_palette = "mlr3x1-wgowgbdf-dys"
+source = "wallpaper"
+
+    [theme.templates]
+    builtin_ids = [
+        "alacritty",
+        "btop",
+        "cava",
+        "emacs",
+        "foot",
+        "gtk3",
+        "gtk4",
+        "ghostty",
+        "helix",
+        "kcolorscheme",
+        "kitty",
+        "luciole",
+        "niri",
+        "qt",
+        "wezterm"
+    ]
+
+[wallpaper.default]
+path = "/home/lorhan/Изображения/wallhaven-3qgq53.png"
+
+[wallpaper.last]
+path = "/home/lorhan/Изображения/wallhaven-3qgq53.png"
+
+[wallpaper.monitors.HDMI-A-2]
+path = "/home/lorhan/Изображения/wallhaven-3qgq53.png"
+
+[widget.launcher]
+custom_image = "/home/lorhan/Загрузки/65da76c3647705fb90f77a88c0bd6ebf.svg"
+
+[widget.network]
+show_label = false
+
+[widget.workspaces]
+style = "minimal"
